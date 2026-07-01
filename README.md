@@ -17,9 +17,9 @@ graph TD
         Main[main.py app] --> Cors[CORS Middleware]
         Cors --> Routing[API Router /v1]
         
-        Routing --> AuthRouter[/auth]
-        Routing --> TaskRouter[/tasks]
-        Routing --> UserRouter[/users]
+        Routing --> AuthRouter["/auth"]
+        Routing --> TaskRouter["/tasks"]
+        Routing --> UserRouter["/users"]
         
         AuthRouter -.-> Security[Security Utilities JWT / bcrypt]
         TaskRouter -.-> Security
